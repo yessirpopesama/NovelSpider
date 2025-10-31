@@ -1,14 +1,14 @@
 {
 	"name": "Novel-Spider",
 	"private": true,
-	"main": "app.js",
+	"main": "index.js",
 	"version": "1.0.0",
-	"discription": "A Novel-Spider",
-	"dependencies" : {
-		"async" : "*",
-		"request": "*",
+	"description": "A Novel-Spider",
+	"engines": {
+		"node": ">=18.20.8"
+	},
+	"dependencies": {
 		"cheerio": "*",
-		"iconv-lite": "*",
-		"bufferhelper": "*"
+		"iconv-lite": "*"
 	}
 }

@@ -4,4 +4,4 @@ module.exports = [{
 }, {
 	url: 'http://www.bookbao.com/view/201208/09/id_XMjg0NTE3.html',
 	targetName: 'shubao'
-}]
+}];
